@@ -1,0 +1,6 @@
+{
+  "name": "Bảng Mã Di Truyền 3D (64 Codon mARN)",
+  "description": "Mô phỏng 3D tương tác đồ họa PBR bảng mã di truyền 64 codon mARN treo tường dạng phím bấm cơ học cho phòng thí nghiệm Sinh học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
